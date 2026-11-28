@@ -1,0 +1,12 @@
+{
+  "business_requirements": 6,
+  "functional_requirements": 24,
+  "non_functional_requirements": 8,
+  "user_stories": 18,
+  "test_cases": 31,
+  "must": 19,
+  "should": 4,
+  "could": 1,
+  "orphans_or_gaps": [],
+  "requirements_with_tests_pct": 100.0
+}

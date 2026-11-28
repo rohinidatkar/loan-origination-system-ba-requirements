@@ -1,0 +1,9 @@
+req_id,category,requirement,br_id
+NFR-01,Availability,99.5% monthly uptime for customer-facing journeys,BR-02
+NFR-02,Performance,Eligibility decision returned in under 5 seconds (p95),BR-01
+NFR-03,Security,PII encrypted at rest (AES-256) and in transit (TLS 1.2+),BR-03
+NFR-04,Auditability,"Audit logs retained 8 years, tamper-evident",BR-03
+NFR-05,Accessibility,WCAG 2.1 AA for the customer web app,BR-02
+NFR-06,Scalability,"Support 2,000 concurrent applications without degradation",BR-02
+NFR-07,Data residency,All customer data stored and processed in India,BR-03
+NFR-08,Usability,Mobile-first; fully usable at 360 px width,BR-02

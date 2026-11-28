@@ -1,0 +1,25 @@
+req_id,title,description,br_id,priority,user_story,test_cases
+FR-01,Online application with save & resume,Customer completes a multi-step form and can resume on any device within 7 days,BR-02,Must,US-01,TC-01;TC-02
+FR-02,Mobile OTP verification,Verify mobile number by OTP before capturing personal data,BR-03,Must,US-01,TC-03
+FR-03,Aadhaar eKYC,"Fetch name, DOB, address via Aadhaar e-KYC API with consent",BR-01,Must,US-02,TC-04;TC-05
+FR-04,PAN verification,Validate PAN and name match through the NSDL/UTI API,BR-03,Must,US-02,TC-06
+FR-05,Credit bureau pull,Fetch bureau score and report after explicit consent,BR-05,Must,US-03,TC-07;TC-08
+FR-06,Income document upload with OCR,"Upload payslips / Form 16; extract employer, salary and dates by OCR",BR-04,Must,US-04,TC-09;TC-10
+FR-07,Bank statement analysis via Account Aggregator,Pull 6 months of statements with consent and compute average balance and obligations,BR-04,Should,US-05,TC-11
+FR-08,Rule-based eligibility engine,"Apply configurable rules (age, income, FOIR, score) to produce a decision band",BR-05,Must,US-06,TC-12;TC-13
+FR-09,Instant pre-approved offer,"Show eligible amount, tenor, rate and EMI within seconds of data capture",BR-02,Must,US-07,TC-14
+FR-10,Straight-through decisioning,"Auto-approve low risk, route medium risk to manual review, auto-decline high risk",BR-04,Must,US-06,TC-15;TC-16
+FR-11,Underwriter work queue,Prioritised queue with a one-page case summary and SLA timers,BR-04,Must,US-08,TC-17
+FR-12,Maker-checker for overrides,Any manual override of a system decision needs a second approver,BR-03,Must,US-09,TC-18
+FR-13,Loan offer generation,"Generate sanction letter with amount, rate, fees and EMI schedule",BR-01,Must,US-07,TC-19
+FR-14,EMI calculator,Interactive EMI calculator on the offer page,BR-02,Could,US-10,TC-20
+FR-15,Aadhaar e-Sign of agreement,Customer signs loan agreement digitally,BR-01,Must,US-11,TC-21
+FR-16,e-NACH mandate,Set up auto-debit mandate during acceptance,BR-05,Must,US-11,TC-22
+FR-17,Disbursal to verified account,Penny-drop verification then IMPS/NEFT payout,BR-01,Must,US-12,TC-23;TC-24
+FR-18,Status tracker and notifications,Real-time stage tracker; SMS / email / WhatsApp on each state change,BR-06,Must,US-13,TC-25
+FR-19,Decision and access audit trail,"Immutable log of every decision, rule version, user action and data access",BR-03,Must,US-14,TC-26
+FR-20,Branch assisted mode,Agent can start and complete an application on behalf of a customer,BR-02,Should,US-15,TC-27
+FR-21,Operations dashboard,"Funnel, TAT and SLA-breach views for ops managers",BR-06,Should,US-16,TC-28
+FR-22,Decline reason codes and notice,Standard reason codes and adverse-action communication,BR-03,Must,US-17,TC-29
+FR-23,Duplicate application detection,Detect same PAN / mobile with an open application,BR-05,Should,US-18,TC-30
+FR-24,Consent and retention management,"Capture, store and honour consent; purge data per retention policy",BR-03,Must,US-03,TC-31

@@ -1,0 +1,9 @@
+{
+  "extra_loans_per_month": 1187,
+  "extra_year1_net_revenue_per_monthly_cohort_inr": 18695250,
+  "processing_cost_as_is_per_month_inr": 10005000,
+  "processing_cost_to_be_per_month_inr": 4264000,
+  "processing_cost_saving_per_month_inr": 5741000,
+  "tat_as_is_days": 7.5,
+  "tat_to_be_days": 1.3
+}

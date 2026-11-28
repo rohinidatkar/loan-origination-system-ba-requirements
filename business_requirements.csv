@@ -1,0 +1,7 @@
+br_id,business_requirement,metric,baseline,target
+BR-01,Cut personal-loan turnaround time (application to disbursal),Avg TAT (days),7.5,<= 2
+BR-02,Reduce application drop-off,Started but not submitted (%),31,<= 18
+BR-03,Be 100% compliant with RBI KYC and audit requirements,Audit findings,7 / year,0 critical
+BR-04,Reduce manual underwriting effort,Manual cases (%),100,<= 40
+BR-05,Protect credit quality while growing volume,90+ DPD rate (%),2.8,<= 3.0
+BR-06,Give customers real-time visibility of application status,'Where is my application' calls per 100 apps,42,<= 15

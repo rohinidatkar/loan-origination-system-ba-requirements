@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" font-family="Arial, sans-serif">
+  <rect width="360" height="640" fill="#f5f7fa" stroke="#9aa5b1"/>
+  <rect width="360" height="56" fill="#2f5d8a"/><text x="16" y="34" fill="#fff" font-size="17" font-weight="bold">Your pre-approved offer</text>
+  <rect x="16" y="72" width="328" height="130" rx="10" fill="#fff" stroke="#2e8b57" stroke-width="2"/>
+  <text x="180" y="102" font-size="12" text-anchor="middle" fill="#555">You are eligible for up to</text>
+  <text x="180" y="146" font-size="34" text-anchor="middle" font-weight="bold" fill="#2e8b57">₹ 5,00,000</text>
+  <text x="180" y="176" font-size="12" text-anchor="middle" fill="#555">Interest from 11.5% p.a. · Valid for 7 days</text>
+  <text x="16" y="236" font-size="13" font-weight="bold">Choose tenor</text>
+  <rect x="16" y="246" width="76" height="36" rx="18" fill="#fff" stroke="#9aa5b1"/><text x="54" y="269" font-size="13" text-anchor="middle">24 m</text>
+  <rect x="104" y="246" width="76" height="36" rx="18" fill="#2f5d8a"/><text x="142" y="269" font-size="13" text-anchor="middle" fill="#fff">36 m</text>
+  <rect x="192" y="246" width="76" height="36" rx="18" fill="#fff" stroke="#9aa5b1"/><text x="230" y="269" font-size="13" text-anchor="middle">48 m</text>
+  <rect x="280" y="246" width="64" height="36" rx="18" fill="#fff" stroke="#9aa5b1"/><text x="312" y="269" font-size="13" text-anchor="middle">60 m</text>
+  <rect x="16" y="304" width="328" height="170" rx="10" fill="#fff" stroke="#d9e0e8"/>
+  <text x="28" y="332" font-size="13" font-weight="bold">Price breakdown (all-in)</text>
+  <text x="28" y="360" font-size="12">Monthly EMI</text><text x="332" y="360" font-size="12" text-anchor="end">₹ 16,488</text>
+  <text x="28" y="384" font-size="12">Processing fee (1%)</text><text x="332" y="384" font-size="12" text-anchor="end">₹ 5,000</text>
+  <text x="28" y="408" font-size="12">GST on fee</text><text x="332" y="408" font-size="12" text-anchor="end">₹ 900</text>
+  <text x="28" y="432" font-size="12">Total interest</text><text x="332" y="432" font-size="12" text-anchor="end">₹ 93,568</text>
+  <line x1="28" y1="444" x2="332" y2="444" stroke="#d9e0e8"/>
+  <text x="28" y="464" font-size="13" font-weight="bold">Amount you receive</text><text x="332" y="464" font-size="13" font-weight="bold" text-anchor="end">₹ 4,94,100</text>
+  <rect x="16" y="500" width="328" height="48" rx="24" fill="#2f5d8a"/><text x="180" y="530" font-size="15" text-anchor="middle" fill="#fff">Accept &amp; e-Sign</text>
+  <text x="180" y="572" font-size="12" text-anchor="middle" fill="#2f5d8a">Why this amount? · Download sanction letter</text>
+  <text x="180" y="624" font-size="10" text-anchor="middle" fill="#888">FR-09 instant offer · FR-13 sanction · FR-14 EMI calculator · FR-15 e-Sign</text>
+</svg>

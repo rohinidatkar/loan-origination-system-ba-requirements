@@ -1,0 +1,55 @@
+story_id,persona,i_want,so_that,gherkin
+US-01,Applicant,start an application and resume it later on any device,I don't lose my progress,"Given I completed 3 of 5 steps on my phone
+When I log in with my verified mobile number on a laptop within 7 days
+Then I land on step 4 with earlier answers pre-filled"
+US-02,Applicant,verify my identity with Aadhaar and PAN online,I don't need to visit a branch,"Given I consent to Aadhaar e-KYC
+When I enter the OTP sent to my Aadhaar-linked mobile
+Then my name, DOB and address are pre-filled and PAN-name match is confirmed"
+US-03,Applicant,control what data the bank can access,I trust the process,"Given I am on the consent screen
+When I decline the credit-bureau pull
+Then I am told the application cannot proceed and no bureau request is made"
+US-04,Salaried applicant,upload my payslip and have details read automatically,I avoid retyping numbers,"Given I upload a clear payslip PDF
+When OCR completes
+Then employer, net salary and month are pre-filled and I can edit them"
+US-05,Applicant,share my bank statements securely through Account Aggregator,I skip emailing PDFs,"Given I approve the Account Aggregator consent
+When statements are fetched
+Then average balance and monthly obligations are calculated for underwriting"
+US-06,Credit policy owner,configure eligibility rules without code changes,policy changes ship in days,"Given FOIR cap is changed from 50% to 45% by an authorised user
+When a new application is evaluated
+Then the new rule version is applied and logged"
+US-07,Applicant,"see my approved amount, rate and EMI right away",I can decide quickly,"Given my application is auto-approved
+When the decision page loads
+Then I see amount, tenor, rate, fees and EMI within 5 seconds"
+US-08,Underwriter,see a one-page summary of each manual case,I decide faster,"Given a case routed for manual review
+When I open it from my queue
+Then I see KYC status, bureau summary, income checks, rule hits and SLA timer"
+US-09,Credit manager,approve or reject underwriter overrides,risk is controlled,"Given an underwriter overrides a system decline
+When they submit
+Then the case moves to a checker and cannot be disbursed until approved"
+US-10,Applicant,try different tenors in an EMI calculator,I choose an affordable EMI,"Given I am on the offer page
+When I change tenor from 36 to 48 months
+Then EMI and total interest update instantly"
+US-11,Applicant,sign the agreement and set up auto-debit online,I get my money sooner,"Given I accepted the offer
+When I complete Aadhaar e-Sign and e-NACH
+Then the agreement is stored and the case moves to disbursal"
+US-12,Applicant,receive funds in my verified account the same day,I can use the loan quickly,"Given the mandate and agreement are complete
+When penny-drop verification succeeds
+Then the loan amount is transferred and I get a confirmation SMS"
+US-13,Applicant,track my application status and get alerts,I don't have to call the bank,"Given my application moves to 'Under review'
+When the status changes
+Then I receive an SMS and the tracker highlights the new stage"
+US-14,Compliance officer,trace every decision to its inputs and rule version,I can answer audits,"Given a disbursed loan ID
+When I open its audit trail
+Then I see each decision, rule version, actor and timestamp"
+US-15,Branch agent,assist a walk-in customer through the same digital journey,branch and digital data stay unified,"Given I log in as an agent
+When I start an application for a customer
+Then the case is tagged 'agent-assisted' and the customer must still give OTP consent"
+US-16,Operations manager,see funnel and SLA breaches on a dashboard,I can fix bottlenecks,"Given it is 10:00
+When I open the dashboard
+Then I see yesterday's starts, submissions, approvals, average TAT and cases past SLA"
+US-17,Declined applicant,understand why I was declined,I can improve and reapply,"Given my application is declined
+When I open the decision page
+Then I see a plain-language reason code and the bureau-report instructions"
+US-18,Risk analyst,prevent duplicate applications,fraud and double counting are reduced,"Given an open application exists for PAN ABCDE1234F
+When a new application uses the same PAN
+Then it is flagged and the customer is shown the existing application"

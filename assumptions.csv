@@ -1,0 +1,6 @@
+assumption,value
+Applications started per month,10000
+Average loan size (INR),350000
+"Net revenue per disbursed loan in year 1 (INR, 4.5%)",15750
+"Processing cost per application, as-is (INR)",1450
+"Processing cost per application, to-be (INR)",520
